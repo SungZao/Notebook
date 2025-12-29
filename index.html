@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Notebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="window">
+  <div class="titlebar">
+    <div class="buttons">
+      <span class="close"></span>
+      <span class="minimize"></span>
+      <span class="maximize"></span>
+    </div>
+    <div class="title">Downloads</div>
+  </div>
+
+  <div class="content">
+  <aside class="sidebar">
+    <h4>Favoritos</h4>
+    <ul>
+      <li class="active">Downloads</li>
+      <li>Documentos</li>
+      <li>Imagens</li>
+      <li>Aplicativos</li>
+    </ul>
+  </aside>
+
+  <main class="files">
+    <div class="file folder" onclick="abrirPasta1()">
+      <img src="file.png">
+      <span>Shows</span>
+    </div>
+
+    <div class="file folder" onclick="abrirPastaProtegida()">
+      <img src="file.png">
+      <span>Família</span>
+    </div>
+
+    <div class="empty-state" id="emptyState">
+  <span class="emoji">☹</span>
+  <p>Não há nada aqui!</p>
+</div>
+
+<div class="family-view" id="familyView">
+  <img src="2.jpg" class="family-photo">
+</div>
+
+<div class="camp-view" id="campView">
+  <img src="Poster.png" class="family-photo">
+  <img src="anotações.png" class="family-photo">
+</div>
+
+
+  </main>
+</div>
+
+
+    </main>
+  </div>
+</div>
+
+
+<div class="lock-screen" id="lockScreen">
+  <div class="lock-box">
+    <button class="lock-close" onclick="fecharLock()">×</button>
+
+    <div class="lock-icon">
+      <img src="https://img.icons8.com/ios-filled/200/ffffff/lock.png">
+    </div>
+
+    <div class="lock-content">
+      <h2>Essa pasta está protegida</h2>
+      <p>Digite a senha para continuar</p>
+
+      <input 
+        type="password" 
+        id="senhaInput" 
+        placeholder="Senha"
+        autocomplete="off"
+      >
+
+      <span class="error" id="errorMsg">Senha incorreta</span>
+    </div>
+
+  </div>
+</div>
+
+<div class="photo-viewer" id="photoViewer">
+  <img id="photoViewerImg">
+</div>
+
+
+<script src="index.js"></script>
+</body>
+</html>
